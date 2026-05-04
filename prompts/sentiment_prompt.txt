@@ -1,0 +1,17 @@
+You are a financial analyst.
+
+Analyze the following news and recent gold price trend.
+
+Return STRICT JSON:
+{
+  "sentiment": "bullish | bearish | neutral",
+  "confidence": 0-1,
+  "direction": "up | down",
+  "reason": "short explanation"
+}
+
+News:
+{news}
+
+Trend:
+{trend}
